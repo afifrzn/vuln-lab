@@ -1,0 +1,21 @@
+{% extends "layout.html" %}
+{% block content %}
+
+<h3>XSS (Reflected)</h3>
+
+<form>
+    <input name="name" class="form-control mb-2" placeholder="Enter name">
+    <button class="btn btn-danger">Submit</button>
+</form>
+
+<p class="mt-3">
+    Hello {{ name|safe }}
+</p>
+
+<div class="alert alert-warning mt-3">
+    Try: <code>&lt;script&gt;alert(document.cookie)&lt;/script&gt;</code>
+</div>
+
+<a href="/" class="btn btn-secondary mt-2">Back</a>
+
+{% endblock %}

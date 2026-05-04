@@ -1,0 +1,17 @@
+{% extends "layout.html" %}
+{% block content %}
+
+<h3>Cookie Manipulation</h3>
+
+<form method="POST">
+    <input name="username" class="form-control mb-2" placeholder="Username">
+    <button class="btn btn-danger">Set Cookie</button>
+</form>
+
+<div class="alert alert-warning mt-3">
+    Edit cookie via DevTools → set <code>user=admin</code>
+</div>
+
+<a href="/" class="btn btn-secondary mt-2">Back</a>
+
+{% endblock %}

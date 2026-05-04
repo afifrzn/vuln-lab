@@ -1,0 +1,26 @@
+{% extends "layout.html" %}
+{% block content %}
+
+<h3>User Profile</h3>
+
+{% if user %}
+    <p><b>Username:</b> {{ user.username }}</p>
+    <p><b>Role:</b> {{ user.role }}</p>
+
+    <h5 class="mt-3">Private Notes:</h5>
+    <ul>
+        {% for note in notes %}
+            <li>{{ note.content }}</li>
+        {% endfor %}
+    </ul>
+{% else %}
+    <p>User not found</p>
+{% endif %}
+
+<div class="alert alert-warning mt-3">
+    Try: <code>?id=1</code>, <code>?id=2</code>, <code>?id=3</code>
+</div>
+
+<a href="/" class="btn btn-secondary mt-2">Back</a>
+
+{% endblock %}

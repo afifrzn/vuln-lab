@@ -1,13 +1,19 @@
 {% extends "layout.html" %}
 {% block content %}
 
-<div class="list-group">
-    <a href="/sqli" class="list-group-item list-group-item-action">SQL Injection</a>
-    <a href="/xss" class="list-group-item list-group-item-action">XSS</a>
-    <a href="/cookie" class="list-group-item list-group-item-action">Cookie</a>
-    <a href="/ssti" class="list-group-item list-group-item-action">SSTI</a>
-    <a href="/transfer" class="list-group-item list-group-item-action">CSRF</a>
-    <a href="/profile?id=1" class="list-group-item list-group-item-action">IDOR</a>
+<h3>Dashboard</h3>
+
+<div class="list-group mt-3">
+    <a href="/sqli" class="list-group-item list-group-item-action">💉 SQL Injection</a>
+    <a href="/xss" class="list-group-item list-group-item-action">⚡ XSS (Reflected)</a>
+    <a href="/cookie" class="list-group-item list-group-item-action">🍪 Cookie Manipulation</a>
+    <a href="/ssti" class="list-group-item list-group-item-action">💥 SSTI</a>
+    <a href="/transfer" class="list-group-item list-group-item-action">💸 CSRF</a>
+    <a href="/profile?id=1" class="list-group-item list-group-item-action">🔓 IDOR</a>
+</div>
+
+<div class="mt-4">
+    <a href="/init" class="btn btn-warning">Init Database</a>
 </div>
 
 {% endblock %}

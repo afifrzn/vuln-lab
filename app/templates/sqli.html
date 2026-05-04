@@ -4,12 +4,16 @@
 <h3>SQL Injection</h3>
 
 <form method="POST">
-    <input class="form-control mb-2" name="username">
+    <input name="username" class="form-control mb-2" placeholder="Username">
     <button class="btn btn-danger">Login</button>
 </form>
 
 <p class="mt-3">{{ result }}</p>
 
-<p>Try: ' OR '1'='1</p>
+<div class="alert alert-warning mt-3">
+    Try: <code>' OR '1'='1</code>
+</div>
+
+<a href="/" class="btn btn-secondary mt-2">Back</a>
 
 {% endblock %}
